@@ -1,0 +1,6 @@
+<ng-container *ngIf="data as cfg">
+  <app-header [data]="cfg"></app-header>
+  <router-outlet></router-outlet>
+  <app-content [data]="cfg"></app-content>
+  <app-footer [data]="cfg"></app-footer>
+</ng-container>
